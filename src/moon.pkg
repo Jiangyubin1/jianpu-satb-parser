@@ -1,0 +1,4 @@
+// Library package: jianpu parser core.
+// Every directory with a moon.pkg file is one MoonBit package;
+// src/ is the library package, cmd/main/ is the executable,
+// test/ holds the black-box tests.

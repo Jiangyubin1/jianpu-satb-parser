@@ -1,0 +1,112 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "pk5zfntvwr-beep/jianpu-satb-parser/src"
+
+import {
+  "moonbitlang/core/debug",
+}
+
+// Values
+pub fn char_string(Char) -> String
+
+pub fn check_range(Part) -> Array[RangeViolation]
+
+pub fn check_score_ranges(Score) -> Array[RangeViolation]
+
+pub fn degree_to_midi(Key, Int32, Int32, Int32) -> Int32
+
+pub fn find_part(Score, Voice) -> Part?
+
+pub fn format_note(Note) -> String
+
+pub fn format_part(Part) -> String
+
+pub fn format_score(Score) -> String
+
+pub fn letter_base(Char) -> Int32?
+
+pub fn note_name(Int32) -> String
+
+pub fn parse_header(String) -> Result[(Key, Int32, Int32), String]
+
+pub fn parse_key(String) -> Result[Key, String]
+
+pub fn parse_note_token(String, Key, Int32) -> Result[Note, String]
+
+pub fn parse_score(String) -> Result[Score, String]
+
+pub fn parse_voice_line(String, String, Key, Int32) -> Result[Part, String]
+
+pub fn scale_steps() -> Array[Int32]
+
+pub fn split_lines(String) -> Array[String]
+
+pub fn split_lyrics(String) -> Array[String]
+
+pub fn split_whitespace(String) -> Array[String]
+
+pub fn trim_ascii(String) -> String
+
+pub fn voice_english(Voice) -> String
+
+pub fn voice_name(Voice) -> String
+
+pub fn voice_range(Voice) -> (Int32, Int32)
+
+// Errors
+
+// Types and methods
+#derive(Eq, @debug.Debug)
+pub(all) struct Key {
+  tonic_name : String
+  tonic_pc : Int32
+  tonic_midi : Int32
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) struct Note {
+  degree : Int32
+  accidental : Int32
+  octave : Int32
+  midi : Int32
+  beats_x4 : Int32
+  bar : Int32
+  is_rest : Bool
+  display : String
+  lyric : String
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) struct Part {
+  voice : Voice
+  notes : Array[Note]
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) struct RangeViolation {
+  voice : Voice
+  bar : Int32
+  index : Int32
+  midi : Int32
+  low : Int32
+  high : Int32
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) struct Score {
+  key : Key
+  beats_per_bar : Int32
+  beat_unit : Int32
+  parts : Array[Part]
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) enum Voice {
+  Soprano
+  Alto
+  Tenor
+  Bass
+}
+
+// Type aliases
+
+// Traits

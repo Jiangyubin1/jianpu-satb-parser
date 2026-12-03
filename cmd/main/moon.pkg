@@ -1,0 +1,5 @@
+import {
+  "pk5zfntvwr-beep/jianpu-satb-parser/src" @lib,
+}
+
+pkgtype(kind: "executable")
