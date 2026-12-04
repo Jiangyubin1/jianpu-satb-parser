@@ -8,7 +8,7 @@
 音域，确认无误再拿去排练，而不是排练时才发现某个声部唱不上去。
 
 > 参赛项目：2026 MoonBit 12 月黑客松（新项目申报）。
-> 报名 GitHub ID：`pk5zfntvwr-beep`。
+> 报名 GitHub ID：`Jiangyubin1`。
 
 ## 快速开始
 
@@ -69,7 +69,7 @@ moon run cmd/main
 
 ## 核心 API
 
-库包是 `pk5zfntvwr-beep/jianpu-satb-parser/src`，主要公开函数：
+库包是 `Jiangyubin1/jianpu-satb-parser/src`，主要公开函数：
 
 | 函数 | 作用 |
 | --- | --- |
@@ -92,7 +92,7 @@ moon run cmd/main
 
 ```
 jianpu-satb-parser/
-├── moon.mod            # 模块信息：pk5zfntvwr-beep/jianpu-satb-parser
+├── moon.mod            # 模块信息：Jiangyubin1/jianpu-satb-parser
 ├── LICENSE             # MIT
 ├── README.md
 ├── GRAMMAR.md          # 输入格式完整说明
@@ -229,7 +229,7 @@ SATB 四声部、合唱乐谱、MoonBit 音乐类项目。
 | 验收标准 | 本项目的情况 |
 | --- | --- |
 | MoonBit 为主要实现语言 | 全部业务逻辑为 MoonBit（`.mbt`），无其他语言实现 |
-| 仓库公开、持续提交 | 待推送到 `github.com/pk5zfntvwr-beep/jianpu-satb-parser` 公开仓库（本机已备好完整项目，未推送） |
+| 仓库公开、持续提交 | 已推送到 `github.com/Jiangyubin1/jianpu-satb-parser` 公开仓库（2026-12-03，提交 dcf3024，19 个文件） |
 | 能够运行 | `moon run cmd/main` 可运行，输出见上；`moon build` 成功 |
 | 清晰 README、可运行示例、必要测试 | 本文件 + `examples/juzisuan.txt` + `test/parser_test.mbt`（19 个测试） |
 | 开源合规 | MIT，见 `LICENSE`；`moon.mod` 的 `license` 字段同样为 MIT |

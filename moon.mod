@@ -1,10 +1,10 @@
-name = "pk5zfntvwr-beep/jianpu-satb-parser"
+name = "Jiangyubin1/jianpu-satb-parser"
 
 version = "0.1.0"
 
 readme = "README.md"
 
-repository = "https://github.com/pk5zfntvwr-beep/jianpu-satb-parser"
+repository = "https://github.com/Jiangyubin1/jianpu-satb-parser"
 
 license = "MIT"
 
